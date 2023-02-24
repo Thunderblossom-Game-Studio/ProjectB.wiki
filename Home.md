@@ -1,1 +1,1 @@
-Welcome to the ProjectB wiki!
+Welcome to the "Courier Clash"!
