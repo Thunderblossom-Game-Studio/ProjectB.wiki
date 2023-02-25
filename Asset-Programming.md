@@ -93,3 +93,5 @@ I will advice you to go learn the basics of Unity Audio before proceeding
 ` // AudioManager.GetMusicClip(string audioID)`
  
   `// AudioManager.GetSoundEffectClip(string audioID)`
+
+## **_Code Examples_**
