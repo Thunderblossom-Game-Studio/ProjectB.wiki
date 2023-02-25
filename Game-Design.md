@@ -27,6 +27,6 @@ PVP AI:
 
 The “Mini-Boss” AI and Traffic AI as explained above will both feature in the PvP game mode.
 
-
+# **_Gameplay Mechanics_**
 
 
