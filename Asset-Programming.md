@@ -41,3 +41,11 @@ Simple way to close a menu : : MenuCassName.Close(Action OnClosed= null);
 > 
 > MainMenu.Close("A void Function or lambda");
 
+## **_Editing UI Menu_**
+
+![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FWEIWvBYF2x7tPECwbK3a%2Fuploads%2Fxy9cwt7X6EwCpC9Dx38Y%2FUI%20System%20Editing.png?alt=media&token=97ad01fc-a0b8-42d0-8f3f-17d3b22809ef)
+
+* Drag the Menu Prefab into the scene
+* You can see all the properties in the inspector
+* Now you can edit the Image and location of UI components
+
