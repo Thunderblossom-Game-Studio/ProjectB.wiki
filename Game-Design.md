@@ -106,12 +106,12 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 ### **_Confetti Cannon_**
 
 * Shoots ball of Confetti
-> * Functions as a launcher
+* > Functions as a launcher
 * Deal 30 Damage
-> * slowed for 3 seconds
+* > slowed for 3 seconds
 * Long Range
 * Reload after Every Shot
-> * 2-second reload time
+* > 2-second reload time
 
 
 
