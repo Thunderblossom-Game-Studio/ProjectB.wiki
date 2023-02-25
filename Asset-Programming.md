@@ -14,3 +14,14 @@ I will advice you to go learn the basics of Unity UI before proceeding:
 
 ![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FWEIWvBYF2x7tPECwbK3a%2Fuploads%2FbvSOzSckx2owpXvj48OA%2FUI%20System.png?alt=media&token=b5871ca8-5650-4365-b2a4-f7589faa5640)
 
+All the UI prefabs you will need can be found in this location
+
+**_First time use_**
+
+![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FWEIWvBYF2x7tPECwbK3a%2Fuploads%2FaPHaqtSRUvnTSS9BH3CM%2FUI%20System%20Start.png?alt=media&token=5a593047-b0bf-4c58-9455-c2f02d5f7e6e)
+
+The UI System prefab should be dragged to the first scene in the game. All menu prefabs should be dragged into the "Menu Prefabs".
+
+
+
+
