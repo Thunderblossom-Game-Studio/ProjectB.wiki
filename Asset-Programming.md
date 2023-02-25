@@ -49,3 +49,28 @@ Simple way to close a menu : : MenuCassName.Close(Action OnClosed= null);
 * You can see all the properties in the inspector
 * Now you can edit the Image and location of UI components
 
+# **_Audio System_**
+
+## **_Introduction_**
+
+I will advice you to go learn the basics of Unity Audio before proceeding
+
+[Introduction to AUDIO in Unity](https://youtu.be/6OT43pvUyfY)
+
+## **_Using the Audio System_**
+
+## _**Locate the Audio System**_
+
+![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FfaA0Vdh8RMwK4fAuHENq%2Fuploads%2FOoJG1A5dW8JsebGhyLRu%2FLoaction.png?alt=media&token=2daffdde-d10b-4c2a-9107-c0eae61b539f)
+
+**_Drag the Audio Manager to the first scene_**
+
+![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FfaA0Vdh8RMwK4fAuHENq%2Fuploads%2FTOJ51TvyK7DDUBd2XCAm%2FScene%20View.png?alt=media&token=54debc2f-ad7d-4e25-ac1d-6d49a4afa508)
+
+* Music Bank - Audio Bank
+* Sfx Bank (Sound Effect) - Audio Bank
+* Music Player -  Audio source
+* SoundEffect Player - Audio source 
+
+> Make sure all required components are dragged in place to avoid error.
+
