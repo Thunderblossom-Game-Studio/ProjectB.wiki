@@ -90,6 +90,6 @@ I will advice you to go learn the basics of Unity Audio before proceeding
 
 ### **_Get Audio from bank_**
 
-`// AudioManager.GetMusicClip(string audioID)
+` // AudioManager.GetMusicClip(string audioID)`
  
-  // AudioManager.GetSoundEffectClip(string audioID)`
+  `// AudioManager.GetSoundEffectClip(string audioID)`
