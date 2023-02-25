@@ -74,3 +74,22 @@ I will advice you to go learn the basics of Unity Audio before proceeding
 
 > Make sure all required components are dragged in place to avoid error.
 
+## **_Audio Bank_**
+
+![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FfaA0Vdh8RMwK4fAuHENq%2Fuploads%2FRgHPn1QLhIkAIG8BMaCT%2FSimilar.png?alt=media&token=e85a1e41-dee5-49a8-afd7-c02745ba82bc)
+
+* A single data in the audio bank contains - > ID (Audio ID), Audio Clip and Info
+* The ID is very **important** and needs to be unique per data, this is used for getting the audio clip in code
+* The Audio Clip is a reference to the audio clip asset, this can be dragged in or selected by clicking on the white circle dot on the right the field.
+* The Similar Audi Clip is a reference to the audio clip array. Used for audio with random sounds
+* The Info text field is useful for providing little information about the audio if necessary
+
+> The audio bank will give error if there are more than one data with the same ID.
+> The audio bank single data box will be red if it has no audio clip.
+> Make sure you put music in music bank & sound effects in Sfx bank!!!
+
+### **_Get Audio from bank_**
+
+`// AudioManager.GetMusicClip(string audioID)
+ 
+  // AudioManager.GetSoundEffectClip(string audioID)`
