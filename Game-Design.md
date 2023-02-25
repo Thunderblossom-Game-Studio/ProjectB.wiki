@@ -113,5 +113,14 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 * Reload after Every Shot
 * > 2-second reload time
 
+## **_Aiming_**
+
+* Player will aim with their mouse (non-steering joystick)
+* When using mouse control the player can look 360° around their car
+* Fixed camera in normal driving position (for when driving)
+* Mouse aiming (for when aiming/looking around)
+* Player will have a basic aiming reticle.
+* Successful hits will display a “Hit-Marker”
+* Successful hits will display the damage dealt (potentially just debug)
 
 
