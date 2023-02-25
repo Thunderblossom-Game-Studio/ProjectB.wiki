@@ -23,7 +23,7 @@ All the UI prefabs you will need can be found in this location
 The UI System prefab should be dragged to the first scene in the game. All menu prefabs should be dragged into the "Menu Prefabs".
 
 
-###**_Code Examples_**
+### **_Code Examples_**
 
 Simple way to open a menu: MenuCassName.Open(Action OnOpened = null);
 
