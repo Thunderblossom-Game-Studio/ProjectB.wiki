@@ -40,18 +40,27 @@ The “Mini-Boss” AI and Traffic AI as explained above will both feature in th
 
 ### _**Package Effects**_
 
-Basic Packages
-Normal Package (No Effect) (Has 50% spawn rate)
-Speed Package:  (25% spawn rate)
-One Package: 10% Speed Increase
-Two Packages: 13% Speed Increase
-Three Packages: 15% Speed Increase
-Four Packages: 20% Speed Increase
-Health Package: (25% spawn rate)
-One Package: +15 Health
-Two Packages : +25 Health
-Three Packages: +35 Health
-Four Packages: +50 Health
+* Basic Packages
+* Normal Package (No Effect) (Has 50% spawn rate)
+* Speed Package:  (25% spawn rate)
+* One Package: 10% Speed Increase
+* Two Packages: 13% Speed Increase
+* Three Packages: 15% Speed Increase
+* Four Packages: 20% Speed Increase
+* Health Package: (25% spawn rate)
+* One Package: +15 Health
+* Two Packages : +25 Health
+* Three Packages: +35 Health
+* Four Packages: +50 Health
 
+## **_Vehicle_**
+
+* A small vehicle
+* Higher Speed and Acceleration
+* Lower package carrying capacity:
+* 2 Packages (Subject to balancing.)
+* Max HP: 100 (Subject to balancing.
+
+Small Vehicles are effective at carrying packages over a small distance, moving back and forth with the protection of their team. Having low health, this vehicle will need to use their speed in order to dodge attacks. This choice is less effective over large distances due to it's limited storage size, and being more likely to knock into objects.
 
 
