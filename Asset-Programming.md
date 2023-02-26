@@ -119,3 +119,24 @@ I will advice you to go learn the basics of Unity Audio before proceeding
 ### **_Play Sound Effect_**
 
 `// AudioManager.PlaySoundEffect(string audioID, bool randomPitch = false)`
+
+## **_3D Audio_**
+
+Watch this video to understand the basics of Unity 3D Audio
+
+[Audio Only Be Heard in a Certain Radius/Distance - Unity 3D Sound](https://youtu.be/LrchScd806w)
+
+* Add the **Audio3D** script to your gameobjects, it will automatically add an audio source component
+* You need to set the audio source component -> **Spatial Blend = 1;**
+* You also need to edit the 3D Sound settings -> **Volume Rolloff can be set to Linear Rolloff**
+* You can then edit the min distance and max distance to your preference.
+
+### **_Useful functions in Audio3D script_**
+
+`// PlaySoundEffect(string audioID)`
+
+`// PlayMusic(string audioID, bool loop)`
+
+`// SetMinDistance(float minDistance) "Distance of sound"`
+
+`// SetMaxDistance(float maxDistance) "Distance of sound"`
