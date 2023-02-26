@@ -10,9 +10,12 @@ Used to manage collectables, create new collectables within the “Collectable M
 * collectablePoolDefault [int]
 * collectablePoolMaximum [int]
 
-CollectablePrefab >  Prefab of base collectable.
-CollectablePoolDefault > Default capacity of the collectable pool
-collectablePoolMaximum > Maximum capacity of the collectable pool.
+CollectablePrefab 
+>  Prefab of base collectable.
+CollectablePoolDefault 
+> Default capacity of the collectable pool
+collectablePoolMaximum 
+> Maximum capacity of the collectable pool.
 
 ## _**Public Methods**_
 
