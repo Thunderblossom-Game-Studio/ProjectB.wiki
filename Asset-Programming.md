@@ -95,3 +95,27 @@ I will advice you to go learn the basics of Unity Audio before proceeding
   `// AudioManager.GetSoundEffectClip(string audioID)`
 
 ## **_Code Examples_**
+
+### **_Play Music_**
+
+`// AudioManager.PlayMusic(string audioID, bool loop = true)`
+
+### **_Pause, Resume, Stop Music_**
+
+`// AudioManager.PauseMusic()`
+
+`// AudioManager.ResumeMusic()`
+
+`// AudioManager.StopMusic()`
+
+### **_Change Music with fade_**
+
+`// AudioManager.ChangeMusicWithFade(string audioID, bool loop = true, float speed = 0.05f)`
+
+### **_Blend between two music_**
+
+`// AudioManager.BlendTwoMusic(string startAudioID, string nextAudioID, bool loop = true)`
+
+### **_Play Sound Effect_**
+
+`// AudioManager.PlaySoundEffect(string audioID, bool randomPitch = false)`
