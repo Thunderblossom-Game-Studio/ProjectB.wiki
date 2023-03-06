@@ -102,6 +102,8 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 
 ## **_Packages_**
 
+### **_Packages Values_**
+
 The packages the players can find will have four rarities : 
 
 * Low Value: 2 Points*
