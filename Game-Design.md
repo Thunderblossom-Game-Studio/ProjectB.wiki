@@ -6,7 +6,7 @@
 
 # **_PvP Overview_**
 
-Pre-game lobby 
+## Pre-game lobby 
 
 The PvP games will begin in the pre-game lobby, here the player will also be able to choose their weapon loadout as well as pick the map they will be playing on (by vote, random selection or party leader choice). Then players can wait for opponents and teammates to join and ready up before starting a match.
 
