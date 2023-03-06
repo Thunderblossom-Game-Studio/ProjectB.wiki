@@ -21,9 +21,12 @@ Players will also be able to steal or destroy packages that enemy team members a
 
 The game will end as soon as a team reaches the required score. However, there will also be a timer that ends the game after 10* minutes and gives the victory to the team with the highest score and calls a draw if the teams are tied. 
 
-PVP AI:
+## **_PVP AI_**
 
-The “Mini-Boss” AI and Traffic AI as explained above will both feature in the PvP game mode.
+PvP will contain multiple AI units, these will include:
+
+*mini bosses
+*traffic ai
 
 # **_Gameplay Mechanics_**
 
