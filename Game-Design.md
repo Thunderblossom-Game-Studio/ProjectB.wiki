@@ -102,6 +102,8 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 
 ## **_Packages_**
 
+The packages the players can find will have four rarities : 
+
 * Low Value: 2 Points*
 * Medium Value: 5 Points*
 * High Value: 10 Points*
@@ -110,6 +112,8 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 * When player dies the packages get destroyed with them.
 
 ### _**Package Effects**_
+
+Packages also have a chance of having passive effects on the vehicles carrying them. These effects also stack accordingly: 
 
 * Basic Packages
 * Normal Package (No Effect) (Has 50% spawn rate)
