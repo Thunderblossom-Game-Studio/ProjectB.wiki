@@ -27,30 +27,6 @@ The “Mini-Boss” AI and Traffic AI as explained above will both feature in th
 
 # **_Gameplay Mechanics_**
 
-## **_Packages_**
-
-* Low Value: 2 Points*
-* Medium Value: 5 Points*
-* High Value: 10 Points*
-* Gold Package: 25 Points* (Visable at all times when spawned, has one of the random effects and gives it to all teammates, when picked up this is the only package the player can hold) the only package which drops on the player dying.
-* Medium and High Value Packages will spawn in locations that are more difficult to reach. (Subject to balancing.)
-* When player dies the packages get destroyed with them.
-
-### _**Package Effects**_
-
-* Basic Packages
-* Normal Package (No Effect) (Has 50% spawn rate)
-* Speed Package:  (25% spawn rate)
-* One Package: 10% Speed Increase
-* Two Packages: 13% Speed Increase
-* Three Packages: 15% Speed Increase
-* Four Packages: 20% Speed Increase
-* Health Package: (25% spawn rate)
-* One Package: +15 Health
-* Two Packages : +25 Health
-* Three Packages: +35 Health
-* Four Packages: +50 Health
-
 ## **_Vehicle_**
 
 * A small vehicle
@@ -120,5 +96,29 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 * Player will have a basic aiming reticle.
 * Successful hits will display a “Hit-Marker”
 * Successful hits will display the damage dealt (potentially just debug)
+
+## **_Packages_**
+
+* Low Value: 2 Points*
+* Medium Value: 5 Points*
+* High Value: 10 Points*
+* Gold Package: 25 Points* (Visable at all times when spawned, has one of the random effects and gives it to all teammates, when picked up this is the only package the player can hold) the only package which drops on the player dying.
+* Medium and High Value Packages will spawn in locations that are more difficult to reach. (Subject to balancing.)
+* When player dies the packages get destroyed with them.
+
+### _**Package Effects**_
+
+* Basic Packages
+* Normal Package (No Effect) (Has 50% spawn rate)
+* Speed Package:  (25% spawn rate)
+* One Package: 10% Speed Increase
+* Two Packages: 13% Speed Increase
+* Three Packages: 15% Speed Increase
+* Four Packages: 20% Speed Increase
+* Health Package: (25% spawn rate)
+* One Package: +15 Health
+* Two Packages : +25 Health
+* Three Packages: +35 Health
+* Four Packages: +50 Health
 
 
