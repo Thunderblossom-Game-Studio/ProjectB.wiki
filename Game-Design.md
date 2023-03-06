@@ -113,10 +113,8 @@ The packages the players can find will have four rarities :
 
 ### _**Package Effects**_
 
-Packages also have a chance of having passive effects on the vehicles carrying them. These effects also stack accordingly: 
+Packages also have a chance of giving the player passive effects on the vehicles carrying them. These effects also stack accordingly: 
 
-* Basic Packages
-* Normal Package (No Effect) (Has 50% spawn rate)
 * Speed Package:  (25% spawn rate)
 * One Package: 10% Speed Increase
 * Two Packages: 13% Speed Increase
@@ -127,5 +125,5 @@ Packages also have a chance of having passive effects on the vehicles carrying t
 * Two Packages : +25 Health
 * Three Packages: +35 Health
 * Four Packages: +50 Health
-
+* Normal Package (No Effect) (Has 50% spawn rate)
 
