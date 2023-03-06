@@ -4,24 +4,22 @@
 [GDD](https://tinyurl.com/tb-gdd)
 
 
-# **_PVP_**
+# **_PvP Overview_**
 
-PVP Overview
+Pre-game lobby 
 
-In PvP matches the players will select a class/loadout before the match begins. At the start of a full round the players will be put into a team with three teammates. After all players are ready the round will start. Both teams spawn at their respective spawns in the centre of the map. These central spawns act as a “bank” where they can deposit packages to score points. 
-
-Scattered across the maps are zones where packages will spawn. Players must pick up the packages and bring them back to their bank to accumulate points. When a point threshold is met or the timer expires the game will end. The AI opponent team will be collecting packages and fighting the player and their team.
-
-Packages will have differing values based on where they spawn. More valuable packages will be found in more difficult to reach locations. Special AI opponents will exist on the map, each will have Golden Packages, they will have unique behaviour that will challenge the player in various ways. When defeated the player will be able to collect their package(s).
+The PvP games will begin in the pre-game lobby, here the player will also be able to choose their weapon loadout as well as pick the map they will be playing on (by vote, random selection or party leader choice). Then players can wait for opponents and teammates to join and ready up before starting a match.
 
 
 ## _**PVP Core loop**_
 
-4v4, teams will spawn in separate spawns in the centre of the map.
-Teams will collect packages from the map, whilst also fighting the enemy team to destroy/steal the packages.
-Packages will spawn in a defined area(s), high value packages will be more difficult to obtain, but allowing the enemy team to intercept whilst they are obtaining them.
-Each team will deliver the packages to their central spawn location
-The team that reaches the point value before the timer ends wins the game/round. Alternatively if the timer runs out before any teams reaches the point value then the team with the most points wins (a draw if the teams has an equal score)
+The players on each team will spawn into the selected level, there will be two spawn points on the map one for each team. There will be three players on each team. both the spawn points will be close to the centre of the map. Each team’s spawn point will also be a bank where the players can drop off the packages they collect. Doing this will raise the respective team’s score. 
+
+The teams will have a short countdown before being prompted to start collecting packages. The map will have dozens  packages scattered around the map. The value of the packages will increase the further away it is from spawn as the risk of delivering these will also increase. These package locations will be pre defined by Level Design. There will also be extra high value packages which can only be obtained from defeating mini bosses or completing other trials.  
+
+Players will also be able to steal or destroy packages that enemy team members are delivering. This can be accomplished by destroying the enemies vehicle. 
+
+The game will end as soon as a team reaches the required score. However, there will also be a timer that ends the game after 10* minutes and gives the victory to the team with the highest score and calls a draw if the teams are tied. 
 
 PVP AI:
 
