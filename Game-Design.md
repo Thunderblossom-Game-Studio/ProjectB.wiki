@@ -21,15 +21,14 @@ Players will also be able to steal or destroy packages that enemy team members a
 
 The game will end as soon as a team reaches the required score. However, there will also be a timer that ends the game after 10* minutes and gives the victory to the team with the highest score or calls a draw if the teams are tied. 
 
-## **_PVP AI_**
-
 PvP will contain multiple AI units, these will include:
 
-* Mini-bosses
-* Traffic AI
-* AI players
+* Mini-bosses - these will be AI enemies the player can fight for a valuable reward.
+* Traffic AI - these AI are cars that drive around the map during a match, the players will have to manoeuvre through these cars while completing their tasks
+* AI players - AI players will be used for the tutorial Level and can also be used as teammates or opponents in any PvP game. These AI will have the same goals and behaviours as the average player.
+more information about AI below
 
-more information on these AI below 
+more information on these AI can be found in "AI Mechanics" 
 
 # **_Gameplay Mechanics_**
 
@@ -135,7 +134,9 @@ Packages also have a chance of giving the player passive effects on the vehicles
 # AI Mechanics
 
 ## AI “Players”
-Overview
+
+### Overview
+
 AI “Players” should be aware of the Game Objective of collecting and returning the most Packages for their team. They should manage Collecting, Returning, Fighting and Fleeing and act upon an optimised decision path. The AI will act as both Enemy Players as well as Teammates.
 The AI will need to be able to use the weapons added to the game. As well as collecting Health, Boost and Ammo when required.
 
@@ -198,7 +199,8 @@ Panic state for environment hazards (area of affection)
 
 
 
-Advanced Requirements
+### Advanced Requirements
+
 The AI will Panic for a Duration and with a Strength of Reaction. 
 Duration: Bigger event longer duration
 Strength of Reaction:
@@ -211,11 +213,14 @@ If the AI is in the Area of Effect for an Event but cannot see it happen, they w
 
 
 ## “Mini-Boss” AI
-Overview
+
+### Overview
+
 “Mini-Bosses” will feature in both PvP and PvE Gameplay. They will function as a different way for Players to get High Value Packages. For this first version, the AI will be using the Small Fast Car. An altered AI will be required for the Larger Vehicle. 
 
 
-Basic Requirements
+### Basic Requirements
+
 AI spawns with 1 High Value Package in it’s Package Inventory
 The AI’s goal is to survive and avoid the Players (AI “Players)
 Drives a small Loop on the map until disturbed
@@ -232,7 +237,8 @@ Uses Weapons as with AI “Players”, but focused on fleeing
 
 
 
-Advanced Requirements
+### Advanced Requirements
+
 Improved avoidance and fleeing ability
 May choose to attack Players if they are below a certain Health threshold
 Improved use of Boost
