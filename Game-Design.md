@@ -8,25 +8,28 @@
 
 ## Pre-game 
 
-The PvP games will begin in the pre-game lobby, here the player will also be able to choose their weapon loadout as well as pick the map they will be playing on (by vote, random selection or party leader choice). Then players can wait for opponents and teammates to join and ready up before starting a match.
+The PvP games will begin in the pre-game lobby, here the player will be able to choose their weapon loadout as well as pick the map they will be playing on (by vote, random selection or party leader choice). Then players can wait for opponents and teammates to join and ready up before starting a match.
 
 
 ## _**PVP Core loop**_
 
 The players on each team will spawn into the selected level, there will be two spawn points on the map one for each team. There will be three players on each team. both the spawn points will be close to the centre of the map. Each team’s spawn point will also be a bank where the players can drop off the packages they collect. Doing this will raise the respective team’s score. 
 
-The teams will have a short countdown before being prompted to start collecting packages. The map will have dozens  packages scattered around the map. The value of the packages will increase the further away it is from spawn as the risk of delivering these will also increase. These package locations will be pre defined by Level Design. There will also be extra high value packages which can only be obtained from defeating mini bosses or completing other trials.  
+The teams will have a short countdown before being prompted to start collecting packages. The map will have dozens of packages scattered across the map. The value of these packages will increase the further away it is from spawn as the risk of delivering these will also increase. These package locations will be pre defined. There will also be extra high value packages which can only be obtained from defeating mini bosses or completing other trials.  
 
 Players will also be able to steal or destroy packages that enemy team members are delivering. This can be accomplished by destroying the enemies vehicle. 
 
-The game will end as soon as a team reaches the required score. However, there will also be a timer that ends the game after 10* minutes and gives the victory to the team with the highest score and calls a draw if the teams are tied. 
+The game will end as soon as a team reaches the required score. However, there will also be a timer that ends the game after 10* minutes and gives the victory to the team with the highest score or calls a draw if the teams are tied. 
 
 ## **_PVP AI_**
 
 PvP will contain multiple AI units, these will include:
 
-* mini bosses
-* traffic ai
+* Mini-bosses
+* Traffic AI
+* AI players
+
+more information on these AI below 
 
 # **_Gameplay Mechanics_**
 
@@ -128,4 +131,110 @@ Packages also have a chance of giving the player passive effects on the vehicles
 * Three Packages: +35 Health
 * Four Packages: +50 Health
 * Normal Package (No Effect) (Has 50% spawn rate)
+
+## AI Mechanics
+
+### AI “Players”
+Overview
+AI “Players” should be aware of the Game Objective of collecting and returning the most Packages for their team. They should manage Collecting, Returning, Fighting and Fleeing and act upon an optimised decision path. The AI will act as both Enemy Players as well as Teammates.
+The AI will need to be able to use the weapons added to the game. As well as collecting Health, Boost and Ammo when required.
+
+All mechanics in this document are currently aimed at the smaller, fast car. Once the second vehicle is added altered behaviours may be required.
+Package Collection
+Basic Requirements
+Path to package locations and collect the package
+Awareness of Package Inventory limits (see GP document Vehicles section)
+Return to “Bank” when their Package Inventory is full
+
+
+Advanced Requirements (to be further specified)
+Decision making around package collection order based on distance and value
+
+
+Combat
+Basic Requirements
+Basic “Fight” against Player/Enemy AI behaviour using Ranged Weapons once implemented
+When in range will shoot at opponents within range.
+Basic “Flee” from player behaviour
+If on Low Health, attempt to run from Player towards closest Objective (Package, Pickup, Spawn, “Bank”)
+Knows it cannot enter the Enemy Team Spawn
+Awareness to avoid Environmental Hazards (see GP document EH section)
+
+
+
+Advanced Requirements (to be further specified)
+Improved decision making in Combat (Fight, Flee, Retreat etc.)
+Tactical decisions on attacking Enemies Vs Gathering Packages
+
+
+
+Pickups
+Basic Requirements
+Basic Pickup location and utilisation when required
+Pickup Health/Boost/Ammo when below a threshold and close enough to a pickup
+
+
+
+Advanced Requirements (to be further specified)
+Improved use of Pickups (More natural integration into other pathfinding routines)
+
+
+### AI Traffic
+Panic Response
+Basic Requirements
+Triggered when a Player (AI “Player”) causes a nearby Event
+Event Examples:
+Player breaks nearby traffic lights
+Player crashes into the AI
+Player crashes in nearby AI Traffic
+Different Events should effect AI Traffic in different vicinities
+When triggered the AI will Panic and Flee in the opposite direction to the Event
+Flee towards a point on a road in the opposite direction
+Panic for 4 seconds
+Panic states:
+Panic state for driver who has been crashed into
+Panic state for other drivers who witness a crash
+Panic state for environment hazards (area of affection)
+
+
+
+Advanced Requirements
+The AI will Panic for a Duration and with a Strength of Reaction. 
+Duration: Bigger event longer duration
+Strength of Reaction:
+Small car crash near them = drive away basically normally
+“Big Event” occurs = Panicked driving, weaving from side to side, faster acceleration, higher top speed
+Line of Sight Check:
+If the AI is in the Area of Effect for an Event but cannot see it happen, they will not Panic
+
+
+
+
+### “Mini-Boss” AI
+Overview
+“Mini-Bosses” will feature in both PvP and PvE Gameplay. They will function as a different way for Players to get High Value Packages. For this first version, the AI will be using the Small Fast Car. An altered AI will be required for the Larger Vehicle. 
+
+
+Basic Requirements
+AI spawns with 1 High Value Package in it’s Package Inventory
+The AI’s goal is to survive and avoid the Players (AI “Players)
+Drives a small Loop on the map until disturbed
+Has an Aggro radius, when a Player enters the AI Flees
+AI will try to run and avoid players. 
+If it manages to get far enough from any Players, return to original Loop
+Does not respawn (Debug, respawn please) 
+Cannot pick-up Packages 
+Can collect Boost pick-ups
+Cannot collect Health Pickups (no effect on driving through) 
+Has 200 Health 
+Basic understanding and use of Boost
+Uses Weapons as with AI “Players”, but focused on fleeing
+
+
+
+Advanced Requirements
+Improved avoidance and fleeing ability
+May choose to attack Players if they are below a certain Health threshold
+Improved use of Boost
+
 
