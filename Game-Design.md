@@ -26,7 +26,6 @@ PvP will contain multiple AI units, these will include:
 * Mini-bosses - these will be AI enemies the player can fight for a valuable reward.
 * Traffic AI - these AI are cars that drive around the map during a match, the players will have to manoeuvre through these cars while completing their tasks
 * AI players - AI players will be used for the tutorial Level and can also be used as teammates or opponents in any PvP game. These AI will have the same goals and behaviours as the average player.
-more information about AI below
 
 more information on these AI can be found in "AI Mechanics" 
 
@@ -181,33 +180,35 @@ Improved use of Pickups (More natural integration into other pathfinding routine
 
 
 ## AI Traffic
-Panic Response
-Basic Requirements
-Triggered when a Player (AI “Player”) causes a nearby Event
-Event Examples:
-Player breaks nearby traffic lights
-Player crashes into the AI
-Player crashes in nearby AI Traffic
-Different Events should effect AI Traffic in different vicinities
-When triggered the AI will Panic and Flee in the opposite direction to the Event
-Flee towards a point on a road in the opposite direction
-Panic for 4 seconds
-Panic states:
-Panic state for driver who has been crashed into
-Panic state for other drivers who witness a crash
-Panic state for environment hazards (area of affection)
+
+### Basic Requirements
+
+* Panic Response
+* Triggered when a Player (AI “Player”) causes a nearby Event
+* Event Examples:
+> * Player breaks nearby traffic lights
+> * Player crashes into the AI
+> * Player crashes in nearby AI Traffic
+* Different Events should effect AI Traffic in different vicinities
+* When triggered the AI will Panic and Flee in the opposite direction to the Event
+* Flee towards a point on a road in the opposite direction
+* Panic for 4 seconds
+* Panic states:
+> * Panic state for driver who has been crashed into
+> * Panic state for other drivers who witness a crash
+> * Panic state for environment hazards (area of affection)
 
 
 
 ### Advanced Requirements
 
-The AI will Panic for a Duration and with a Strength of Reaction. 
-Duration: Bigger event longer duration
-Strength of Reaction:
-Small car crash near them = drive away basically normally
-“Big Event” occurs = Panicked driving, weaving from side to side, faster acceleration, higher top speed
-Line of Sight Check:
-If the AI is in the Area of Effect for an Event but cannot see it happen, they will not Panic
+* The AI will Panic for a Duration and with a Strength of Reaction. 
+* Duration: Bigger event longer duration
+* Strength of Reaction:
+* Small car crash near them = drive away basically normally
+* “Big Event” occurs = Panicked driving, weaving from side to side, faster acceleration, higher top speed
+* Line of Sight Check:
+* If the AI is in the Area of Effect for an Event but cannot see it happen, they will not Panic
 
 
 
@@ -221,26 +222,26 @@ If the AI is in the Area of Effect for an Event but cannot see it happen, they w
 
 ### Basic Requirements
 
-AI spawns with 1 High Value Package in it’s Package Inventory
-The AI’s goal is to survive and avoid the Players (AI “Players)
-Drives a small Loop on the map until disturbed
-Has an Aggro radius, when a Player enters the AI Flees
-AI will try to run and avoid players. 
-If it manages to get far enough from any Players, return to original Loop
-Does not respawn (Debug, respawn please) 
-Cannot pick-up Packages 
-Can collect Boost pick-ups
-Cannot collect Health Pickups (no effect on driving through) 
-Has 200 Health 
-Basic understanding and use of Boost
-Uses Weapons as with AI “Players”, but focused on fleeing
+* AI spawns with 1 High Value Package in it’s Package Inventory
+* The AI’s goal is to survive and avoid the Players (AI “Players)
+* Drives a small Loop on the map until disturbed
+* Has an Aggro radius, when a Player enters the AI Flees
+* AI will try to run and avoid players. 
+* If it manages to get far enough from any Players, return to original Loop
+* Does not respawn (Debug, respawn please) 
+* Cannot pick-up Packages 
+* Can collect Boost pick-ups
+* Cannot collect Health Pickups (no effect on driving through) 
+* Has 200 Health 
+* Basic understanding and use of Boost
+* Uses Weapons as with AI “Players”, but focused on fleeing
 
 
 
 ### Advanced Requirements
 
-Improved avoidance and fleeing ability
-May choose to attack Players if they are below a certain Health threshold
-Improved use of Boost
+* Improved avoidance and fleeing ability
+* May choose to attack Players if they are below a certain Health threshold
+* Improved use of Boost
 
 
