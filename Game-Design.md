@@ -187,8 +187,6 @@ Package Collection
 
 ## AI Traffic
 
-1. Panic response 
-
 ### Basic Requirements
 
 * Triggered when a Player (AI “Player”) causes a nearby Event
