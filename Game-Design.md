@@ -48,7 +48,7 @@ Upon health running out, the vehicle as well as the packages the player was hold
 
 ### **_Movement Mechanics_**
 
-_**Boost: **_
+_**Boost**_
 
 Boost will be implemented to be the same for every vehicle type/class. (100 boost)
 Will be consumed/replenished at the same rate for all players/vehicles. (+5 boost out of combat per second)
