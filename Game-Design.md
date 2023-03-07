@@ -132,9 +132,9 @@ Packages also have a chance of giving the player passive effects on the vehicles
 * Four Packages: +50 Health
 * Normal Package (No Effect) (Has 50% spawn rate)
 
-## AI Mechanics
+# AI Mechanics
 
-### AI “Players”
+## AI “Players”
 Overview
 AI “Players” should be aware of the Game Objective of collecting and returning the most Packages for their team. They should manage Collecting, Returning, Fighting and Fleeing and act upon an optimised decision path. The AI will act as both Enemy Players as well as Teammates.
 The AI will need to be able to use the weapons added to the game. As well as collecting Health, Boost and Ammo when required.
@@ -179,7 +179,7 @@ Advanced Requirements (to be further specified)
 Improved use of Pickups (More natural integration into other pathfinding routines)
 
 
-### AI Traffic
+## AI Traffic
 Panic Response
 Basic Requirements
 Triggered when a Player (AI “Player”) causes a nearby Event
@@ -210,7 +210,7 @@ If the AI is in the Area of Effect for an Event but cannot see it happen, they w
 
 
 
-### “Mini-Boss” AI
+## “Mini-Boss” AI
 Overview
 “Mini-Bosses” will feature in both PvP and PvE Gameplay. They will function as a different way for Players to get High Value Packages. For this first version, the AI will be using the Small Fast Car. An altered AI will be required for the Larger Vehicle. 
 
