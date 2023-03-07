@@ -73,23 +73,23 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 
 ### **_Foam Dart Gun (Nerf Gun):_**
 
-* * Shoots Foam Darts
+* Shoots Foam Darts
 * Deals 10 damage
 * Medium Range
 * Fully Automatic
-* > Faster Rate of Fire, but not by too much
+* Faster Rate of Fire, but not by too much
 * Reload after 12 shots
-* > 1-second reload time
+* 1-second reload time
 
 ### **_Confetti Cannon_**
 
 * Shoots ball of Confetti
-* > Functions as a launcher
+* Functions as a launcher
 * Deal 30 Damage
-* > slowed for 3 seconds
+* slowed for 3 seconds
 * Long Range
 * Reload after Every Shot
-* > 2-second reload time
+* 2-second reload time
 
 ## **_Aiming_**
 
@@ -141,49 +141,56 @@ The AI will need to be able to use the weapons added to the game. As well as col
 
 All mechanics in this document are currently aimed at the smaller, fast car. Once the second vehicle is added altered behaviours may be required.
 Package Collection
-Basic Requirements
-Path to package locations and collect the package
-Awareness of Package Inventory limits (see GP document Vehicles section)
-Return to “Bank” when their Package Inventory is full
+
+### Basic Requirements
+
+* Path to package locations and collect the package
+* Awareness of Package Inventory limits (see GP document Vehicles section)
+* Return to “Bank” when their Package Inventory is full
 
 
-Advanced Requirements (to be further specified)
-Decision making around package collection order based on distance and value
+### Advanced Requirements (to be further specified)
+
+* Decision making around package collection order based on distance and value
 
 
-Combat
-Basic Requirements
-Basic “Fight” against Player/Enemy AI behaviour using Ranged Weapons once implemented
-When in range will shoot at opponents within range.
-Basic “Flee” from player behaviour
-If on Low Health, attempt to run from Player towards closest Objective (Package, Pickup, Spawn, “Bank”)
-Knows it cannot enter the Enemy Team Spawn
-Awareness to avoid Environmental Hazards (see GP document EH section)
+### Combat Basic Requirements
 
-
-
-Advanced Requirements (to be further specified)
-Improved decision making in Combat (Fight, Flee, Retreat etc.)
-Tactical decisions on attacking Enemies Vs Gathering Packages
+* Basic “Fight” against Player/Enemy AI behaviour using Ranged Weapons once implemented
+* When in range will shoot at opponents within range.
+* Basic “Flee” from player behaviour
+* If on Low Health, attempt to run from Player towards closest Objective (Package, Pickup, Spawn, “Bank”)
+* Knows it cannot enter the Enemy Team Spawn
+* Awareness to avoid Environmental Hazards (see GP document EH section)
 
 
 
-Pickups
-Basic Requirements
-Basic Pickup location and utilisation when required
-Pickup Health/Boost/Ammo when below a threshold and close enough to a pickup
+### Combat Advanced Requirements(to be further specified)
+
+* Improved decision making in Combat (Fight, Flee, Retreat etc.)
+* Tactical decisions on attacking Enemies Vs Gathering Packages
 
 
 
-Advanced Requirements (to be further specified)
-Improved use of Pickups (More natural integration into other pathfinding routines)
+
+### Pickup Basic Requirements
+
+* Basic Pickup location and utilisation when required
+* Pickup Health/Boost/Ammo when below a threshold and close enough to a pickup
+
+
+
+### Pickup Advanced Requirements (to be further specified)
+
+* Improved use of Pickups (More natural integration into other pathfinding routines)
 
 
 ## AI Traffic
 
+1. Panic response 
+
 ### Basic Requirements
 
-* Panic Response
 * Triggered when a Player (AI “Player”) causes a nearby Event
 * Event Examples:
 > * Player breaks nearby traffic lights
