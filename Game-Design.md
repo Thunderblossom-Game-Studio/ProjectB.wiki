@@ -87,19 +87,14 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 * Reload after Every Shot
 * 2-second reload time
 
-## **_Aiming_**
+## **_Camera and Aiming_**
 
-* Player will aim with their mouse (non-steering joystick)
-* When using mouse control the player can look 360° around their car
-* Fixed camera in normal driving position (for when driving)
-* Mouse aiming (for when aiming/looking around)
-* Player will have a basic aiming reticle.
-* Successful hits will display a “Hit-Marker”
-* Successful hits will display the damage dealt (potentially just debug)
+The player will control the camera with the mouse or right joystick. The default camera mode will be driving mode. This will be a fixed camera behind the car. Holding down left click or left trigger will switch the camera to combat mode. When using this mode the player can look 360° around their car and aim their weapon accordingly.
+The player will also have a basic aiming reticle, successful hits will display a “Hit-Marker” around the reticle. Successful hits will also display the damage dealt (potentially just debug)
 
 ## **_Packages_**
 
-### **_Package rarity_**
+### **_Package Value_**
 
 The packages the players can find will have four rarities:
 
