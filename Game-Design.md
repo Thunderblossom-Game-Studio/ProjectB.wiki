@@ -33,26 +33,22 @@ more information on these AI can be found in "AI Mechanics"
 
 ## **_Vehicle_**
 
-* A small vehicle
-* Higher Speed and Acceleration
-* Lower package carrying capacity:
-* 2 Packages (Subject to balancing.)
-* Max HP: 100 (Subject to balancing.
+The player will play as a small delivery vehicle. This vehicle will have high speed and acceleration and be able to carry 2 packages at a time. The vehicle will also have a default Max HP of 100 (Subject to balancing)
 
-Small Vehicles are effective at carrying packages over a small distance, moving back and forth with the protection of their team. Having low health, this vehicle will need to use their speed in order to dodge attacks. This choice is less effective over large distances due to it's limited storage size, and being more likely to knock into objects.
+Small Vehicles are effective at carrying packages over a small distance, moving back and forth with the protection of their team. Having low health this vehicle will need to use their speed in order to dodge attacks. This choice is less effective over large distances due to it's limited storage size, and being more likely to knock into objects.
 
 ### _**Health**_
 
-Health can be affected by health increase packages, with health being regen'd based on speed of the car. 
-Upon health running out, the vehicle as well as the packages the player was holding would be destroyed and any effects cleared from the player.
+Health can be affected by health increase packages which will increase the player's max health(see 'package effects' section).
+Health will also automatically regenerate if the player is below 100HP and outside of combat. The rate of regeneration will be dependent on the vehicle's speed, the faster the player drives the faster they regenerate.
+Upon health running out, the vehicle as well as the packages the player was holding will be destroyed and any effects cleared from the player.
 
 ### **_Movement Mechanics_**
 
 _**Boost**_
 
-Boost will be implemented to be the same for every vehicle type/class. (100 boost)
-Will be consumed/replenished at the same rate for all players/vehicles. (+5 boost out of combat per second)
-When boost ends, player decelerates to their regular top speed.
+The player will be able to boost throughout the match. This will allow the players to breifly go faster their regular Max speed. The player will start the match with 50% of their max boost. Boost will deplete at a rate of 10% per second and regenerate at a rate of 5% per second when not boosting.
+When boost ends, player decelerates to their regular top speeds.
 
 _**Vehicle Auto-Flip/Reset**_
 
