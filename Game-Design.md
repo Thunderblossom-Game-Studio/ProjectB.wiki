@@ -99,32 +99,33 @@ After a certain time-frame of non-movement, the player will be auto reset to a p
 
 ## **_Packages_**
 
-### **_Packages Values_**
+### **_Package rarity_**
 
-The packages the players can find will have four rarities : 
+The packages the players can find will have four rarities:
 
-* Low Value: 2 Points*
-* Medium Value: 5 Points*
-* High Value: 10 Points*
-* Gold Package: 25 Points* (Visable at all times when spawned, has one of the random effects and gives it to all teammates, when picked up this is the only package the player can hold) the only package which drops on the player dying.
-* Medium and High Value Packages will spawn in locations that are more difficult to reach. (Subject to balancing.)
-* When player dies the packages get destroyed with them.
+* Low Value: worth 2 Points and spawn close to the centre of the map
+* Medium Value: worth 5 Points spawns further from base making deliveries more risky
+* High Value: worth 10 Points and spawns in far out and hard to reach locations 
+* Gold Package: 25 Points (Visible at all times when spawned, has one of the random package effects and gives it to all teammates, when picked up this is the only package the player can hold) the only package which drops on the player dying.
 
-### _**Package Effects**_
+All Packages are destroyed when a player dies except for the gold package which is dropped 
 
-Packages also have a chance of giving the player passive effects on the vehicles carrying them. These effects also stack accordingly: 
+### **_Package Effects_**
 
-* Speed Package:  (25% spawn rate)
-* One Package: 10% Speed Increase
-* Two Packages: 13% Speed Increase
-* Three Packages: 15% Speed Increase
-* Four Packages: 20% Speed Increase
-* Health Package: (25% spawn rate)
-* One Package: +15 Health
-* Two Packages : +25 Health
-* Three Packages: +35 Health
-* Four Packages: +50 Health
+Packages also have a chance of having passive effects on the vehicles carrying them. These effects also stack accordingly:
+
 * Normal Package (No Effect) (Has 50% spawn rate)
+* Speed Package: (25% spawn rate)
+- One Package: gives a 10% Speed Increase
+- Two Packages: gives a 13% Speed Increase
+- Three Packages: gives 15% Speed Increase
+- Four Packages: gives a 20% Speed Increase
+* Health Package: (25% spawn rate)
+- One Package: gives +15 Max Health
+- Two Packages : gives +25 Max Health
+- Three Packages: gives +35 Max Health
+- Four Packages: gives +50 Max Health
+
 
 # AI Mechanics
 
