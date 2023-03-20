@@ -45,3 +45,15 @@ From the RouteUser script you can control the move speed and rotation speed of t
 The routes script allows you to add as many "waypoints" to your route as you like. Just click the + icon in the Route section and you can add "points" then move them around and the blimp will follow that specific path in order and return to the beginning at the end to close the loop.
 Also, always remember to include NetworkManager so physics such as rigidbody work in your scene!
 Also, for networking, you will likely need a NetworkTransform component and other components in order for the blimp to work with FishNet. See Networking documentation on GitBook for more info.
+
+# **_ShrinkingZone_**
+
+The shrinking zone prefab can be found in: ProjectB/Assets/_Developers/GP/AntonN/Prefabs.
+
+The shrinking zone has the following attributes that can be modified:
+* Waves is a list you can add to by clicking the plus icon. You can have as many or as few waves as you want. The wave number can be assigned to order your waves, the wave size will determine how much it will scale on each axis, and the duration is how long that wave will take to scale.
+* Seconds to next wave is how long the timer will be between each wave, counting down to the next.
+* Wave change delay is how long there is a wait period between the wave changing and the next countdown starting.
+* Countdown timer text allows you to customise the UI text for where you want the countdown to show up in Game view.
+
+There is also a collision script attached to the "visual" object so any object in the Car layer that collides with the zone will take damage.
