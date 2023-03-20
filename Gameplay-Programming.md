@@ -46,7 +46,7 @@ The routes script allows you to add as many "waypoints" to your route as you lik
 Also, always remember to include NetworkManager so physics such as rigidbody work in your scene!
 Also, for networking, you will likely need a NetworkTransform component and other components in order for the blimp to work with FishNet. See Networking documentation on GitBook for more info.
 
-# **_ShrinkingZone_**
+# **_Shrinking Zone_**
 
 The shrinking zone prefab can be found in: ProjectB/Assets/_Developers/GP/AntonN/Prefabs.
 
