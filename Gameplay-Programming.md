@@ -41,6 +41,7 @@ The main ones you need to worry about are the following:
 From the RouteUser script you can control the move speed and rotation speed of the blimp when it moves along the routes using the BlimpPath script.
 * Drop Amount lets you chose how many bombs you want the blimp to drop at once.
 * Raycast distance is how far you want the blimp to reach and detect on the y-axis.
+*You can change the drop delay, which is how long after a bomb has been dropped, the blimp will ignore the player for, and will only continue attacking once the delay period has ended.
 
 The routes script allows you to add as many "waypoints" to your route as you like. Just click the + icon in the Route section and you can add "points" then move them around and the blimp will follow that specific path in order and return to the beginning at the end to close the loop.
 Also, always remember to include NetworkManager so physics such as rigidbody work in your scene!
@@ -57,3 +58,4 @@ The shrinking zone has the following attributes that can be modified:
 * Countdown timer text allows you to customise the UI text for where you want the countdown to show up in Game view.
 
 There is also a collision script attached to the "visual" object so any object in the Car layer that collides with the zone will take damage.
+The shrinking zone currently remains unused and some elements might be reused for sandstorm.
