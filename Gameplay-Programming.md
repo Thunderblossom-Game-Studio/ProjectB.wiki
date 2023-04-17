@@ -59,3 +59,19 @@ The shrinking zone has the following attributes that can be modified:
 
 There is also a collision script attached to the "visual" object so any object in the Car layer that collides with the zone will take damage.
 The shrinking zone currently remains unused and some elements might be reused for sandstorm.
+
+# **_Sandstorm_**
+Sandstorm overlay:
+*
+Seconds to sandstorm:
+*
+Minimum range on X:
+*
+Maximum range on X:
+*
+Minimum range on Z:
+*
+Maximum range on Z:
+*
+Countdown timer text:
+*
