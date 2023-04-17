@@ -62,9 +62,9 @@ The shrinking zone currently remains unused and some elements might be reused fo
 
 # **_Sandstorm_**
 Sandstorm overlay:
-* This
+* 
 Seconds to sandstorm:
-* This
+* 
 Minimum range on X:
 *
 Maximum range on X:
