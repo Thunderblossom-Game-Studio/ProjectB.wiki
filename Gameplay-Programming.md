@@ -62,16 +62,16 @@ The shrinking zone currently remains unused and some elements might be reused fo
 
 # **_Sandstorm_**
 Sandstorm overlay:
-* 
+* Visual effect of the sandstorm.
 Seconds to sandstorm:
-* 
+* Time interval between each sandstorm "wave".
 Minimum range on X:
-*
+* The minimum of how far the sandstorm can randomly spawn on the X-axis.
 Maximum range on X:
-*
+* The maximum of how far the sandstorm can randomly spawn on the X-axis.
 Minimum range on Z:
-*
+* The minimum of how far the sandstorm can randomly spawn on the Z-axis.
 Maximum range on Z:
-*
+* The maximum of how far the sandstorm can randomly spawn on the X-axis.
 Countdown timer text:
-*
+* The UI element for the timer that counts down to the next sandstorm.
